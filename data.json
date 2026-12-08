@@ -1,15 +1,15 @@
 [
   {
     "full_name": "neovim/neovim",
-    "stargazers_count": 104232,
-    "open_issues_count": 1978,
-    "forks_count": 7352
+    "stargazers_count": 104385,
+    "open_issues_count": 1995,
+    "forks_count": 7356
   },
   {
     "full_name": "Shopify/hydrogen",
-    "stargazers_count": 2189,
-    "open_issues_count": 80,
-    "forks_count": 470
+    "stargazers_count": 2190,
+    "open_issues_count": 88,
+    "forks_count": 469
   },
   {
     "full_name": "sanity-io/hydrogen-sanity-demo",
@@ -25,7 +25,7 @@
   },
   {
     "full_name": "nvimdev/dashboard-nvim",
-    "stargazers_count": 2872,
+    "stargazers_count": 2870,
     "open_issues_count": 72,
     "forks_count": 198
   },
