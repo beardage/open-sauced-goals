@@ -1,31 +1,31 @@
 [
   {
     "full_name": "neovim/neovim",
-    "stargazers_count": 104385,
-    "open_issues_count": 1995,
-    "forks_count": 7356
+    "stargazers_count": 104386,
+    "open_issues_count": 2010,
+    "forks_count": 7352
   },
   {
     "full_name": "Shopify/hydrogen",
-    "stargazers_count": 2190,
-    "open_issues_count": 88,
-    "forks_count": 469
+    "stargazers_count": 2191,
+    "open_issues_count": 80,
+    "forks_count": 470
   },
   {
     "full_name": "sanity-io/hydrogen-sanity-demo",
     "stargazers_count": 335,
     "open_issues_count": 15,
-    "forks_count": 87
+    "forks_count": 88
   },
   {
     "full_name": "sanity-io/hydrogen-sanity-demo",
     "stargazers_count": 335,
     "open_issues_count": 15,
-    "forks_count": 87
+    "forks_count": 88
   },
   {
     "full_name": "nvimdev/dashboard-nvim",
-    "stargazers_count": 2870,
+    "stargazers_count": 2872,
     "open_issues_count": 72,
     "forks_count": 198
   },
@@ -33,6 +33,6 @@
     "full_name": "open-sauced/open-sauced",
     "stargazers_count": 946,
     "open_issues_count": 0,
-    "forks_count": 1176
+    "forks_count": 1175
   }
 ]

@@ -7,9 +7,9 @@
   },
   {
     "full_name": "morluto/rea",
-    "stargazers_count": 493141,
-    "open_issues_count": 1302,
-    "forks_count": 118880
+    "stargazers_count": 496472,
+    "open_issues_count": 1265,
+    "forks_count": 119416
   },
   {
     "full_name": "bennjordan/Wavest",
@@ -19,43 +19,43 @@
   },
   {
     "full_name": "EvanBacon/serve-sim",
-    "stargazers_count": 2994,
+    "stargazers_count": 3003,
     "open_issues_count": 32,
     "forks_count": 174
   },
   {
     "full_name": "tobi/qmd",
-    "stargazers_count": 31928,
-    "open_issues_count": 305,
-    "forks_count": 2015
+    "stargazers_count": 31999,
+    "open_issues_count": 314,
+    "forks_count": 2025
   },
   {
     "full_name": "DietrichGebert/ponytail",
-    "stargazers_count": 206962,
-    "open_issues_count": 383,
-    "forks_count": 11957
+    "stargazers_count": 209095,
+    "open_issues_count": 341,
+    "forks_count": 12175
   },
   {
     "full_name": "mattpocock/skills",
-    "stargazers_count": 342503,
-    "open_issues_count": 239,
-    "forks_count": 29086
+    "stargazers_count": 344916,
+    "open_issues_count": 232,
+    "forks_count": 29311
   },
   {
     "full_name": "mattpocock/sandcastle",
-    "stargazers_count": 9463,
-    "open_issues_count": 97,
-    "forks_count": 1016
+    "stargazers_count": 9503,
+    "open_issues_count": 87,
+    "forks_count": 1020
   },
   {
     "full_name": "jurplel/InstantSpaceSwitcher",
-    "stargazers_count": 2344,
+    "stargazers_count": 2348,
     "open_issues_count": 40,
-    "forks_count": 104
+    "forks_count": 105
   },
   {
     "full_name": "mogenson/PaperWM.spoon",
-    "stargazers_count": 1828,
+    "stargazers_count": 1829,
     "open_issues_count": 22,
     "forks_count": 89
   },
@@ -67,57 +67,57 @@
   },
   {
     "full_name": "milanglacier/minuet-ai.nvim",
-    "stargazers_count": 1474,
+    "stargazers_count": 1478,
     "open_issues_count": 15,
     "forks_count": 70
   },
   {
     "full_name": "obsidian-nvim/obsidian.nvim",
-    "stargazers_count": 2270,
+    "stargazers_count": 2272,
     "open_issues_count": 42,
     "forks_count": 154
   },
   {
     "full_name": "dmmulroy/.dotfiles",
-    "stargazers_count": 1024,
+    "stargazers_count": 1028,
     "open_issues_count": 0,
     "forks_count": 63
   },
   {
     "full_name": "johnste/finicky",
-    "stargazers_count": 5351,
+    "stargazers_count": 5359,
     "open_issues_count": 61,
     "forks_count": 233
   },
   {
     "full_name": "folke/sidekick.nvim",
-    "stargazers_count": 2836,
+    "stargazers_count": 2837,
     "open_issues_count": 61,
     "forks_count": 182
   },
   {
     "full_name": "google-gemini/gemini-cli",
-    "stargazers_count": 109770,
-    "open_issues_count": 814,
-    "forks_count": 15112
+    "stargazers_count": 109908,
+    "open_issues_count": 842,
+    "forks_count": 15138
   },
   {
     "full_name": "geerlingguy/mini-rack",
-    "stargazers_count": 4150,
-    "open_issues_count": 262,
+    "stargazers_count": 4159,
+    "open_issues_count": 263,
     "forks_count": 108
   },
   {
     "full_name": "vasturiano/react-force-graph",
-    "stargazers_count": 3392,
+    "stargazers_count": 3395,
     "open_issues_count": 218,
     "forks_count": 356
   },
   {
     "full_name": "LayerXcom/next-navigation-guard",
     "stargazers_count": 598,
-    "open_issues_count": 34,
-    "forks_count": 40
+    "open_issues_count": 35,
+    "forks_count": 41
   },
   {
     "full_name": "afonsofrancof/worktrees.nvim",
@@ -127,31 +127,31 @@
   },
   {
     "full_name": "PatrickJS/awesome-cursorrules",
-    "stargazers_count": 41222,
-    "open_issues_count": 152,
-    "forks_count": 3581
+    "stargazers_count": 41232,
+    "open_issues_count": 160,
+    "forks_count": 3592
   },
   {
     "full_name": "ggandor/leap.nvim",
-    "stargazers_count": 5023,
+    "stargazers_count": 5022,
     "open_issues_count": 27,
     "forks_count": 54
   },
   {
     "full_name": "aidenybai/react-scan",
-    "stargazers_count": 21874,
+    "stargazers_count": 21876,
     "open_issues_count": 76,
     "forks_count": 392
   },
   {
     "full_name": "sphamba/smear-cursor.nvim",
-    "stargazers_count": 2093,
-    "open_issues_count": 11,
+    "stargazers_count": 2098,
+    "open_issues_count": 12,
     "forks_count": 30
   },
   {
     "full_name": "azat-io/eslint-plugin-perfectionist",
-    "stargazers_count": 2942,
+    "stargazers_count": 2946,
     "open_issues_count": 1,
     "forks_count": 67
   },
@@ -163,9 +163,9 @@
   },
   {
     "full_name": "hakimel/reveal.js",
-    "stargazers_count": 72725,
+    "stargazers_count": 72741,
     "open_issues_count": 945,
-    "forks_count": 17006
+    "forks_count": 17003
   },
   {
     "full_name": "chaitanyabsprip/present.nvim",
@@ -175,8 +175,8 @@
   },
   {
     "full_name": "architecture-decision-record/architecture-decision-record",
-    "stargazers_count": 17611,
-    "open_issues_count": 20,
-    "forks_count": 2830
+    "stargazers_count": 17636,
+    "open_issues_count": 19,
+    "forks_count": 2828
   }
 ]
